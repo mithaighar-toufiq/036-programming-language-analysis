@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#036 Programming Language Analysis — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg class="logo" viewBox="0 0 64 64" aria-label="Language analysis logo"><rect x="6" y="44" width="10" height="14" fill="#2ea36b"/><rect x="22" y="30" width="10" height="28" fill="#f2b705"/><rect x="38" y="16" width="10" height="42" fill="#e8eef2"/><path d="M6 38 L26 24 L44 12 L58 6" stroke="#ff6b4a" stroke-width="4" fill="none"/><circle cx="58" cy="6" r="4" fill="#ff6b4a"/></svg>
+<div><h1>#036 Programming Language Analysis <span class="badge">Intermediate</span></h1>
+<p class="sub">Explore an embedded <strong>sample dataset</strong> of 14 languages. Every number below is computed live in your browser from that dataset — filter it and the statistics, chart and correlation all recalculate.</p></div>
+</header>
+<main>
+<div class="note"><strong>Sample data:</strong> popularity index, median salary (USD thousands/year) and job postings are illustrative sample values embedded in this file, not live market data. Nothing leaves your device.</div>
+<section class="controls" aria-label="Filters">
+<label>Search language<input id="q" type="search" placeholder="e.g. rust"></label>
+<label>Paradigm<select id="paradigm"><option value="">All paradigms</option></select></label>
+<label>Typing<select id="typing"><option value="">Any typing</option><option>Static</option><option>Dynamic</option></select></label>
+<label>Minimum salary ($k)<input id="minSal" type="number" min="0" max="300" placeholder="0"></label>
+<label>Sort by<select id="sort"><option value="pop">Popularity</option><option value="sal">Salary</option><option value="jobs">Job postings</option><option value="year">Year created</option><option value="name">Name A–Z</option></select></label>
+</section>
+<p class="err" id="err" role="alert"></p>
+<section class="stats" id="stats"></section>
+<div class="grid">
+<section class="panel"><h2>Languages (<span id="count">0</span>)</h2><div id="tableWrap"></div></section>
+<section class="panel"><h2>Popularity index chart</h2><div id="chart"></div>
+<h2 style="margin-top:24px">Insight</h2><p id="insight" style="line-height:1.6;color:#c7d5df"></p></section>
+</div>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
